@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FigureGeometriche", "FigureGeometriche\FigureGeometriche.csproj", "{85AEC4A8-A12A-4982-8F51-D1CDDEB18DCB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{85AEC4A8-A12A-4982-8F51-D1CDDEB18DCB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85AEC4A8-A12A-4982-8F51-D1CDDEB18DCB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85AEC4A8-A12A-4982-8F51-D1CDDEB18DCB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85AEC4A8-A12A-4982-8F51-D1CDDEB18DCB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5944477A-7566-4777-9D5E-704749EC7D63}
+	EndGlobalSection
+EndGlobal
